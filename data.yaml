@@ -1,0 +1,14 @@
+names:
+- formal beard
+- formal hair
+- formal id card
+- formal shoes
+- formal tuck in
+- informal beard
+- informal hair
+- informal id card
+- informal shoes
+- informal tuck in
+nc: 10
+train: /content/drive/MyDrive/Ai project/folders/train/images
+val: /content/drive/MyDrive/Ai project/folders/valid/images
